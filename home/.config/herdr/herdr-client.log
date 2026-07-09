@@ -1,0 +1,18 @@
+2026-07-09T14:03:57.955924Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=4814
+2026-07-09T14:03:57.955978Z  INFO herdr::client: connecting to server path=/Users/dalfert/.config/herdr/herdr-client.sock
+2026-07-09T14:03:58.204036Z  INFO herdr::client: handshake succeeded version=16 encoding=SemanticFrame
+2026-07-09T14:06:13.006826Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-09T14:06:13.008046Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-09T14:08:43.865430Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-09T14:08:43.866585Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-09T14:09:22.330838Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=4814
+2026-07-09T14:22:08.805888Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=7962
+2026-07-09T14:22:08.806875Z  INFO herdr::client: connecting to server path=/Users/dalfert/.config/herdr/herdr-client.sock
+2026-07-09T14:22:09.017208Z  INFO herdr::client: handshake succeeded version=16 encoding=SemanticFrame
+2026-07-09T14:23:05.932611Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-09T14:23:05.933425Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-09T14:23:09.978985Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-09T14:23:09.979076Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-09T14:29:07.966314Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-09T14:29:07.967467Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-07-09T14:34:19.392845Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=7962
