@@ -24,6 +24,8 @@ config.hide_tab_bar_if_only_one_tab = true
 
 config.window_decorations = "RESIZE"
 
+--config.default_prog = { "C:\\Program Files\\Git\\bin\\bash.exe", "-l" }
+
 -- Add more configuration options here
 --
 
