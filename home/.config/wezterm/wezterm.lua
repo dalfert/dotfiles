@@ -4,7 +4,9 @@ local wezterm = require("wezterm")
 -- This will hold the configuration
 local config = wezterm.config_builder()
 
+-- https://www.nerdfonts.com/font-downloads
 config.font = wezterm.font("CommitMono Nerd Font")
+
 config.font_size = 18.0
 
 config.window_background_opacity = 0.8
